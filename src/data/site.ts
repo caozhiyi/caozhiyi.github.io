@@ -215,6 +215,19 @@ const sharedProjects = {
 const sharedWritings = {
   zh: [
     {
+      title: "当 AI 说“我”时",
+      description: "AI 流畅地说出“我建议”“我刚才理解错了”，它说的“我”和人说的“我”是一回事吗？从语言学索引词、洛克与休谟、佛教无我到丹尼特的叙事重心与帕菲特的延续，剖析人机在第一人称背后的真实差异。",
+      href: "/zh/articles/when-ai-says-i/",
+      meta: "AI 编程 · 哲学思辨",
+      publishedAt: "2026-12-04",
+      related: [
+        {
+          label: "它不是低配的人：关于 LLM 智能本身的几个判断",
+          href: "/zh/articles/llm-intelligence-blackbox/"
+        }
+      ]
+    },
+    {
       title: "AI 替我们写了代码，那谁来懂代码",
       description: "当 AI 写了九成的代码、读代码也交给了机器，谁来真正懂代码？结合 Anthropic 的 code review 实践与解释深度错觉，聊聊代码理解的困境与个人的应对。",
       href: "/zh/articles/who-understands-the-code/",
@@ -394,6 +407,19 @@ const sharedWritings = {
     }
   ],
   en: [
+    {
+      title: "When AI Says \"I\"",
+      description: "AI says \"I suggest\" and \"I misunderstood earlier\" without missing a beat — is its \"I\" anything like ours? Tracing indexicals, Locke, Hume, Buddhist non-self, Dennett's center of narrative gravity, and Parfit's continuity to see what really separates human and machine.",
+      href: "/en/articles/when-ai-says-i/",
+      meta: "AI Coding · Philosophy",
+      publishedAt: "2026-12-04",
+      related: [
+        {
+          label: "It Is Not a Lesser Human: Notes on What LLMs Actually Are",
+          href: "/en/articles/llm-intelligence-blackbox/"
+        }
+      ]
+    },
     {
       title: "AI Writes the Code for Us Now — So Who Understands It?",
       description: "When AI writes ninety percent of the code and machines do most of the reading, who truly understands the code? Reflections on Anthropic's code review practices, the illusion of explanatory depth, and what AI explainers can never tell us.",
@@ -668,6 +694,19 @@ const sharedWritingGroups = {
       description: "围绕大模型、上下文、工具调用与工程闭环，记录 AI 编程系统背后的真实机制。",
       items: [
           {
+                title: "当 AI 说“我”时",
+                description: "AI 流畅地说出“我建议”“我刚才理解错了”，它说的“我”和人说的“我”是一回事吗？从语言学索引词、洛克与休谟、佛教无我到丹尼特的叙事重心与帕菲特的延续，剖析人机在第一人称背后的真实差异。",
+                href: "/zh/articles/when-ai-says-i/",
+                meta: "AI 编程 · 哲学思辨",
+                publishedAt: "2026-12-04",
+                related: [
+                  {
+                    label: "它不是低配的人：关于 LLM 智能本身的几个判断",
+                    href: "/zh/articles/llm-intelligence-blackbox/"
+                  }
+                ]
+              },
+          {
                 title: "AI 替我们写了代码，那谁来懂代码",
                 description: "当 AI 写了九成的代码、读代码也交给了机器，谁来真正懂代码？结合 Anthropic 的 code review 实践与解释深度错觉，聊聊代码理解的困境与个人的应对。",
                 href: "/zh/articles/who-understands-the-code/",
@@ -887,6 +926,19 @@ const sharedWritingGroups = {
       name: "AI Coding",
       description: "Essays on large models, context, tool use, and the engineering loops behind AI coding systems.",
       items: [
+          {
+                title: "When AI Says \"I\"",
+                description: "AI says \"I suggest\" and \"I misunderstood earlier\" without missing a beat — is its \"I\" anything like ours? Tracing indexicals, Locke, Hume, Buddhist non-self, Dennett's center of narrative gravity, and Parfit's continuity to see what really separates human and machine.",
+                href: "/en/articles/when-ai-says-i/",
+                meta: "AI Coding · Philosophy",
+                publishedAt: "2026-12-04",
+                related: [
+                  {
+                    label: "It Is Not a Lesser Human: Notes on What LLMs Actually Are",
+                    href: "/en/articles/llm-intelligence-blackbox/"
+                  }
+                ]
+              },
           {
                 title: "AI Writes the Code for Us Now — So Who Understands It?",
                 description: "When AI writes ninety percent of the code and machines do most of the reading, who truly understands the code? Reflections on Anthropic's code review practices, the illusion of explanatory depth, and what AI explainers can never tell us.",
