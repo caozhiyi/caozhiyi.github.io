@@ -1,5 +1,5 @@
 ---
-seoTitle: "Why “Software Is Eating the World” Is Only Half Right: From Rules to Tokens"
+seoTitle: "Why 'Software Is Eating the World' Is Only Half Right: From Rules to Tokens"
 ---
 
 # Software Ate Only Half the World: From Rule-Based to Token-Based

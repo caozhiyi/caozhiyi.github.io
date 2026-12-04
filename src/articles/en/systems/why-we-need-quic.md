@@ -8,7 +8,7 @@ Finally, finally, finally.
 
 quicX is a complete QUIC and HTTP/3 library — from raw socket-level data reception at the bottom up to HTTP-layer interface semantics at the top — a fully featured, architecturally tuned implementation. It packs a lot of features, spans a lot of layers, and accumulates a lot of implementation detail. This piece zooms out: **what kinds of problems do you actually have to solve to implement a QUIC/HTTP/3 protocol library?**
 
-I wrote a piece a while back called *What is HTTP/3*, which gave a kind of encyclopedia-style introduction to QUIC and HTTP/3 — features lined up next to each other, without much depth on the *why*. This piece flips that. Instead of cataloging features again, I want to trace the chain of cause and effect behind them — *knowing what is fine, but knowing why is the harder and more useful thing.* Let's start with: why did QUIC need to exist?
+I wrote a piece a while back called *What is HTTP/3*, which gave a kind of encyclopedia-style introduction to QUIC and HTTP/3 — features lined up next to each other, without much depth on the *why*. This piece flips that. Instead of cataloging features again, I want to trace the chain of cause and effect behind them — *knowing what it does is easy; knowing why it was designed that way is the harder and more useful part.* Let's start with: why did QUIC need to exist?
 
 ---
 
@@ -111,4 +111,4 @@ quicX: [quicX](https://github.com/caozhiyi/quicX)
 
 It implements most of what the RFCs spell out, and I'm still filling in the gaps.
 
-Sharing it here, modestly. Onward, together.
+I'm sharing it here in the hope it proves useful — feedback and PRs are always welcome.

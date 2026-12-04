@@ -2,11 +2,11 @@
 seoTitle: "From Copilot to Agents: Two Years of AI Pair Programming, Reconsidered"
 ---
 
-# Riding the Wave: From Verb Coding to AI Collaboration — One Engineer's Reflection and Reset
+# Riding the Wave: From Vibe Coding to AI Collaboration — One Engineer's Reflection and Reset
 
 Since GPT-4 landed in 2023 and rattled the world, AI has been moving at a pace it's hard to keep up with. As an engineer working on the internet stack, I've been on the receiving end of every aftershock. This isn't some gentle current. It's a tidal wave reshaping the skill tree we've all been climbing.
 
-Look back over these two years and it's been one paradigm shift after another: from awkwardly pasting code into a chat box; to AI-native IDEs like Cursor showing up and letting us *describe* code into existence — the rise of **Verb Coding**; to projects like Open Space starting to circle the harder problem of multi-engineer collaboration and code seriousness, hinting at what we might call **Space-Driven Coding**.
+Look back over these two years and it's been one paradigm shift after another: from awkwardly pasting code into a chat box; to AI-native IDEs like Cursor showing up and letting us *describe* code into existence — the rise of **Vibe Coding**; to projects like Open Space starting to circle the harder problem of multi-engineer collaboration and code seriousness, hinting at what we might call **Space-Driven Coding**.
 
 Whether you embrace it or push back, the wave carries you either way. Anxiety and excitement come together; so do confusion and small flashes of clarity. This piece is about my own AI coding experience over the last couple of years — an attempt to find a clean line through the noise, in case any of it is useful to someone else.
 
@@ -36,7 +36,7 @@ It cut down on documentation lookups and Google searches, but it was still essen
 
 In this era, we were *couriers*. We carried information back and forth between two worlds: human intent into the AI, AI output back into the codebase. Faster, sure. But the fragmentation always made it feel like AI was just a smarter Google, not a real coding partner.
 
-### 2. Second-Generation AI: AI Embedded in the IDE (The Copilot Era & Verb Coding)
+### 2. Second-Generation AI: AI Embedded in the IDE (The Copilot Era & Vibe Coding)
 
 GitHub Copilot, and then Cursor, changed the game.
 
@@ -44,7 +44,7 @@ Once the AI could read the current file's context — and via RAG, even index yo
 
 You don't switch out of the IDE anymore. You write a comment: `// parse the user-uploaded CSV and store it in Redis`, hit Tab, and a ghostly suggestion appears, using the `RedisClient` and `CsvParser` *you* defined in *your* project.
 
-This is the seed of **Verb Coding**. Attention starts moving from *syntax* to *intent*. You describe the verb; the AI fills in the subjects and objects.
+This is the seed of **Vibe Coding**. Attention starts moving from *syntax* to *intent*. You describe what you want; the AI fills in the implementation.
 
 Cursor takes this further. `Cmd+K` lets you rewrite a code block in plain language. `@Codebase` lets the AI reason about the whole project. The bar for writing code drops, but the bar for *describing* what you want — prompt engineering — goes up. You learn to describe intent precisely, and to review AI output the way a product manager would.
 

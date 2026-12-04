@@ -207,6 +207,6 @@ You now know how to steer the wheel: the context window is the model's entire wo
 
 Together they form one foundational view: **everything that happens between you and a large model is, at heart, information management inside a finite text box.** Where you put information, how much you put in, what order you put it in — those decisions directly shape the output. Every concept that comes later — Agent context bloat, the cost of tool descriptions, the progressive disclosure pattern of Skills — is just an extension of this same foundation.
 
-I've been pulling these threads further along this same line, and turning my notes into an open-source book: *First Principles of AI Programming*. If this kind of thinking interests you, you can keep reading here:
+I've been pulling these threads further along this same line, and turning my notes into an open-source book: *First Principles of AI Coding*. If this kind of thinking interests you, you can keep reading here:
 
-[*First Principles of AI Programming* on GitHub](https://github.com/caozhiyi/ai-programming-book)
+[*First Principles of AI Coding* on GitHub](https://github.com/caozhiyi/ai-programming-book)

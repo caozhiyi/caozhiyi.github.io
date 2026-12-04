@@ -536,7 +536,7 @@ const sharedWritings = {
       ]
     },
     {
-      title: "Inside the Wave: From Verb Coding to AI Collaboration",
+      title: "Inside the Wave: From Vibe Coding to AI Collaboration",
       description: "A reflection on the evolution of AI coding from chatbots and Copilots to autonomous agents, and what it means for developers.",
       href: "/en/articles/ai-collaboration/",
       meta: "AI Coding · AI",
@@ -1009,7 +1009,7 @@ const sharedWritingGroups = {
                 publishedAt: "2026-05-20"
               },
           {
-                title: "Inside the Wave: From Verb Coding to AI Collaboration",
+                title: "Inside the Wave: From Vibe Coding to AI Collaboration",
                 description: "A reflection on the evolution of AI coding from chatbots and Copilots to autonomous agents, and what it means for developers.",
                 href: "/en/articles/ai-collaboration/",
                 meta: "AI Coding · AI",

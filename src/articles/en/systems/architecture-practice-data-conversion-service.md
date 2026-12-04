@@ -31,7 +31,7 @@ The inbound adapters speak HTTP to the outside world. Each adapter is free to ex
 
 The outbound adapters mirror this — they take in-memory data from the core domain and translate it into whatever wire format the corresponding downstream service expects.
 
-The next design question: **how should the adapters and the core domain be organized in code, and how should the threading look?** When designing the internals of a service, I keep one twelve-character mantra in mind: **接口搭建框架，实现拓展细节** — *use interfaces to build the skeleton; use implementations to fill in the detail.* So the first thing to figure out is how to express this architecture through interfaces.
+The next design question: **how should the adapters and the core domain be organized in code, and how should the threading look?** When designing the internals of a service, I keep one simple rule in mind: *use interfaces to build the skeleton; use implementations to fill in the detail.* So the first thing to figure out is how to express this architecture through interfaces.
 
 If you stare at the business logic, the whole thing collapses into a **data processing pipeline**. The processing path for any given piece of data is determined the moment it lands on an inbound adapter. That path consists of:
 

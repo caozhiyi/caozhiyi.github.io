@@ -38,7 +38,7 @@ Lao Zhou asked me again, "You still think programmers won't get replaced?"
 
 I told him, "The ones writing code might. The ones building software won't."
 
-I half-knew I was just giving myself a way to step down. But when I said it out loud, I really did believe it.
+I half-knew I was just giving myself an out. But when I said it out loud, I really did believe it.
 
 **March 15, 2024**
 
