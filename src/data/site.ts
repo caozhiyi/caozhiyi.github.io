@@ -404,6 +404,44 @@ const sharedWritings = {
       href: "/zh/articles/ai-understanding-code-illusion/",
       meta: "AI 编程 · LLM",
       publishedAt: "2026-05-20"
+    },
+    {
+      title: "重构 CppNet 网络库",
+      description: "记录 CppNet 从三层到四层架构的彻底重构：引入独立 Dispatcher 与分层时间轮、改用线程本地存储消除全局锁、为何在 Windows 上放弃 IOCP 改用 wepoll，以及多线程惊群与单线程绑定连接的工程取舍。",
+      href: "/zh/articles/refactoring-cppnet/",
+      meta: "系统设计 · Networking",
+      publishedAt: "2021-06-29",
+      related: [
+        {
+          label: "C++ 网络库都干了什么：CppNet",
+          href: "/zh/articles/cppnet-networking-library/"
+        },
+        {
+          label: "深入剖析网络 IO 复用",
+          href: "/zh/articles/network-io-multiplexing/"
+        },
+        {
+          label: "quicX 简史",
+          href: "/zh/articles/quicx-history/"
+        }
+      ]
+    },
+    {
+      title: "C++ 网络库都干了什么：CppNet",
+      description: "以自研跨平台 C++11 TCP 异步网络库 CppNet 为例，梳理非阻塞 Socket、epoll 与 IOCP 的 Proactor/Reactor 抽象、多线程事件循环、惊群处理与分块循环缓存的设计与实现。",
+      href: "/zh/articles/cppnet-networking-library/",
+      meta: "系统设计 · Networking",
+      publishedAt: "2019-08-24",
+      related: [
+        {
+          label: "重构 CppNet 网络库",
+          href: "/zh/articles/refactoring-cppnet/"
+        },
+        {
+          label: "深入剖析网络 IO 复用",
+          href: "/zh/articles/network-io-multiplexing/"
+        }
+      ]
     }
   ],
   en: [
@@ -589,6 +627,44 @@ const sharedWritings = {
       href: "/en/articles/ai-understanding-code-illusion/",
       meta: "AI Coding · LLM",
       publishedAt: "2026-05-20"
+    },
+    {
+      title: "Refactoring CppNet",
+      description: "Notes on refactoring CppNet from three layers to four: introducing a dedicated dispatcher and hierarchical timing wheel, replacing global locks with thread-local maps, why Windows moved from IOCP to wepoll, and thundering-herd trade-offs.",
+      href: "/en/articles/refactoring-cppnet/",
+      meta: "Systems · Networking",
+      publishedAt: "2021-06-29",
+      related: [
+        {
+          label: "What a C++ Network Library Actually Does: CppNet",
+          href: "/en/articles/cppnet-networking-library/"
+        },
+        {
+          label: "Network IO Multiplexing",
+          href: "/en/articles/network-io-multiplexing/"
+        },
+        {
+          label: "A Brief History of quicX",
+          href: "/en/articles/quicx-history/"
+        }
+      ]
+    },
+    {
+      title: "What a C++ Network Library Actually Does: CppNet",
+      description: "Inside the design of CppNet, a cross-platform C++11 asynchronous TCP networking library — covering non-blocking sockets, unifying epoll and IOCP behind a Proactor API, multi-threaded event loops, thundering-herd handling, and chunked ring buffers.",
+      href: "/en/articles/cppnet-networking-library/",
+      meta: "Systems · Networking",
+      publishedAt: "2019-08-24",
+      related: [
+        {
+          label: "Refactoring CppNet",
+          href: "/en/articles/refactoring-cppnet/"
+        },
+        {
+          label: "Network IO Multiplexing",
+          href: "/en/articles/network-io-multiplexing/"
+        }
+      ]
     }
   ] satisfies Record<Locale, HighlightItem[]>
 };
@@ -686,6 +762,44 @@ const sharedWritingGroups = {
                 href: "/zh/articles/distributed-query/",
                 meta: "系统设计 · 架构",
                 publishedAt: "2025-10-14"
+              },
+          {
+                title: "重构 CppNet 网络库",
+                description: "记录 CppNet 从三层到四层架构的彻底重构：引入独立 Dispatcher 与分层时间轮、改用线程本地存储消除全局锁、为何在 Windows 上放弃 IOCP 改用 wepoll，以及多线程惊群与单线程绑定连接的工程取舍。",
+                href: "/zh/articles/refactoring-cppnet/",
+                meta: "系统设计 · Networking",
+                publishedAt: "2021-06-29",
+                related: [
+                  {
+                    label: "C++ 网络库都干了什么：CppNet",
+                    href: "/zh/articles/cppnet-networking-library/"
+                  },
+                  {
+                    label: "深入剖析网络 IO 复用",
+                    href: "/zh/articles/network-io-multiplexing/"
+                  },
+                  {
+                    label: "quicX 简史",
+                    href: "/zh/articles/quicx-history/"
+                  }
+                ]
+              },
+          {
+                title: "C++ 网络库都干了什么：CppNet",
+                description: "以自研跨平台 C++11 TCP 异步网络库 CppNet 为例，梳理非阻塞 Socket、epoll 与 IOCP 的 Proactor/Reactor 抽象、多线程事件循环、惊群处理与分块循环缓存的设计与实现。",
+                href: "/zh/articles/cppnet-networking-library/",
+                meta: "系统设计 · Networking",
+                publishedAt: "2019-08-24",
+                related: [
+                  {
+                    label: "重构 CppNet 网络库",
+                    href: "/zh/articles/refactoring-cppnet/"
+                  },
+                  {
+                    label: "深入剖析网络 IO 复用",
+                    href: "/zh/articles/network-io-multiplexing/"
+                  }
+                ]
               }
       ]
     },
@@ -919,6 +1033,44 @@ const sharedWritingGroups = {
                 href: "/en/articles/distributed-query/",
                 meta: "Systems · Design",
                 publishedAt: "2025-10-14"
+              },
+          {
+                title: "Refactoring CppNet",
+                description: "Notes on refactoring CppNet from three layers to four: introducing a dedicated dispatcher and hierarchical timing wheel, replacing global locks with thread-local maps, why Windows moved from IOCP to wepoll, and thundering-herd trade-offs.",
+                href: "/en/articles/refactoring-cppnet/",
+                meta: "Systems · Networking",
+                publishedAt: "2021-06-29",
+                related: [
+                  {
+                    label: "What a C++ Network Library Actually Does: CppNet",
+                    href: "/en/articles/cppnet-networking-library/"
+                  },
+                  {
+                    label: "Network IO Multiplexing",
+                    href: "/en/articles/network-io-multiplexing/"
+                  },
+                  {
+                    label: "A Brief History of quicX",
+                    href: "/en/articles/quicx-history/"
+                  }
+                ]
+              },
+          {
+                title: "What a C++ Network Library Actually Does: CppNet",
+                description: "Inside the design of CppNet, a cross-platform C++11 asynchronous TCP networking library — covering non-blocking sockets, unifying epoll and IOCP behind a Proactor API, multi-threaded event loops, thundering-herd handling, and chunked ring buffers.",
+                href: "/en/articles/cppnet-networking-library/",
+                meta: "Systems · Networking",
+                publishedAt: "2019-08-24",
+                related: [
+                  {
+                    label: "Refactoring CppNet",
+                    href: "/en/articles/refactoring-cppnet/"
+                  },
+                  {
+                    label: "Network IO Multiplexing",
+                    href: "/en/articles/network-io-multiplexing/"
+                  }
+                ]
               }
       ]
     },
