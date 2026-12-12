@@ -215,6 +215,23 @@ const sharedProjects = {
 const sharedWritings = {
   zh: [
     {
+      title: "生产环境性能排查实战：从火焰图盲区到 RingBuffer 陷阱",
+      description: "一次私有化项目交付中的生产性能排障实录：从容器内抓取 async-profiler 火焰图、撞上采样盲区，到借 JProfiler 线程时间线揪出同步网络阻塞与 RingBuffer WaitStrategy 陷阱，再用出口耗时打点拆解同步链路的周期性波动。",
+      href: "/zh/articles/production-performance-troubleshooting/",
+      meta: "系统设计 · Performance",
+      publishedAt: "2026-12-12",
+      related: [
+        {
+          label: "软件性能之 CPU",
+          href: "/zh/articles/software-performance-cpu/"
+        },
+        {
+          label: "软件性能之 IO",
+          href: "/zh/articles/software-performance-io/"
+        }
+      ]
+    },
+    {
       title: "当 AI 说“我”时",
       description: "AI 流畅地说出“我建议”“我刚才理解错了”，它说的“我”和人说的“我”是一回事吗？从语言学索引词、洛克与休谟、佛教无我到丹尼特的叙事重心与帕菲特的延续，剖析人机在第一人称背后的真实差异。",
       href: "/zh/articles/when-ai-says-i/",
@@ -389,14 +406,30 @@ const sharedWritings = {
       description: "从多核、缓存、分支预测等硬件特性出发，探讨如何压榨 CPU 的计算时钟周期。",
       href: "/zh/articles/software-performance-cpu/",
       meta: "系统设计 · CPU",
-      publishedAt: "2025-05-31"
+      publishedAt: "2025-05-31",
+      related: [
+        {
+          label: "生产环境性能排查实战：从火焰图盲区到 RingBuffer 陷阱",
+          href: "/zh/articles/production-performance-troubleshooting/"
+        }
+      ]
     },
     {
       title: "软件性能之 IO",
       description: "从磁盘、网络、内存和锁四个维度理解 IO 的性能瓶颈，以及系统设计如何用长板资源补短板。",
       href: "/zh/articles/software-performance-io/",
       meta: "系统设计 · IO",
-      publishedAt: "2026-04-06"
+      publishedAt: "2026-04-06",
+      related: [
+        {
+          label: "生产环境性能排查实战：从火焰图盲区到 RingBuffer 陷阱",
+          href: "/zh/articles/production-performance-troubleshooting/"
+        },
+        {
+          label: "《深入解析 QUIC 与 HTTP/3》第 2 章：拷贝的艺术——零拷贝 Buffer 的生存哲学",
+          href: "https://caozhiyi.cc/quicx-book/01_infrastructure/02_zero_copy_buffer/"
+        }
+      ]
     },
     {
       title: "大模型是怎么“思考”的",
@@ -445,6 +478,23 @@ const sharedWritings = {
     }
   ],
   en: [
+    {
+      title: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
+      description: "A real-world JVM production profiling postmortem: capturing async-profiler flame graphs inside Docker, hitting the on-CPU sampling blind spot, uncovering blocking I/O and RingBuffer WaitStrategy contention with JProfiler, and isolating periodic latency spikes across a synchronous pipeline.",
+      href: "/en/articles/production-performance-troubleshooting/",
+      meta: "Systems · Performance",
+      publishedAt: "2026-12-12",
+      related: [
+        {
+          label: "Software Performance: CPU",
+          href: "/en/articles/software-performance-cpu/"
+        },
+        {
+          label: "Software Performance: IO",
+          href: "/en/articles/software-performance-io/"
+        }
+      ]
+    },
     {
       title: "When AI Says \"I\"",
       description: "AI says \"I suggest\" and \"I misunderstood earlier\" without missing a beat — is its \"I\" anything like ours? Tracing indexicals, Locke, Hume, Buddhist non-self, Dennett's center of narrative gravity, and Parfit's continuity to see what really separates human and machine.",
@@ -606,7 +656,13 @@ const sharedWritings = {
       description: "An exploration of CPU hardware traits like multi-core execution, cache lines, and branch prediction, and how to optimize computational execution.",
       href: "/en/articles/software-performance-cpu/",
       meta: "Systems · CPU",
-      publishedAt: "2025-05-31"
+      publishedAt: "2025-05-31",
+      related: [
+        {
+          label: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
+          href: "/en/articles/production-performance-troubleshooting/"
+        }
+      ]
     },
     {
       title: "Software Performance: IO",
@@ -615,6 +671,10 @@ const sharedWritings = {
       meta: "Systems · IO",
       publishedAt: "2026-04-06",
       related: [
+        {
+          label: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
+          href: "/en/articles/production-performance-troubleshooting/"
+        },
         {
           label: "Inside QUIC & HTTP/3, Ch. 2: The Art of Copies — The Philosophy of Zero-Copy Buffers",
           href: "https://caozhiyi.cc/quicx-book/01_infrastructure/02_zero_copy_buffer/"
@@ -675,6 +735,23 @@ const sharedWritingGroups = {
       name: "系统设计",
       description: "从抽象、性能、内存和 IO 等底层约束出发，理解系统如何被组织起来。",
       items: [
+          {
+                title: "生产环境性能排查实战：从火焰图盲区到 RingBuffer 陷阱",
+                description: "一次私有化项目交付中的生产性能排障实录：从容器内抓取 async-profiler 火焰图、撞上采样盲区，到借 JProfiler 线程时间线揪出同步网络阻塞与 RingBuffer WaitStrategy 陷阱，再用出口耗时打点拆解同步链路的周期性波动。",
+                href: "/zh/articles/production-performance-troubleshooting/",
+                meta: "系统设计 · Performance",
+                publishedAt: "2026-12-12",
+                related: [
+                  {
+                    label: "软件性能之 CPU",
+                    href: "/zh/articles/software-performance-cpu/"
+                  },
+                  {
+                    label: "软件性能之 IO",
+                    href: "/zh/articles/software-performance-io/"
+                  }
+                ]
+              },
           {
                 title: "quicX 简史",
                 description: "从 cppnet、hudp 到 QUIC 协议栈，记录一个个人开发者历时多年用 C++ 实现 QUIC/HTTP3 的曲折历程，以及 AI 时代开发效率的变迁与感悟。",
@@ -952,6 +1029,23 @@ const sharedWritingGroups = {
       name: "Systems Design",
       description: "Essays on abstraction, performance, memory, IO, and the constraints that shape software systems.",
       items: [
+          {
+                title: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
+                description: "A real-world JVM production profiling postmortem: capturing async-profiler flame graphs inside Docker, hitting the on-CPU sampling blind spot, uncovering blocking I/O and RingBuffer WaitStrategy contention with JProfiler, and isolating periodic latency spikes across a synchronous pipeline.",
+                href: "/en/articles/production-performance-troubleshooting/",
+                meta: "Systems · Performance",
+                publishedAt: "2026-12-12",
+                related: [
+                  {
+                    label: "Software Performance: CPU",
+                    href: "/en/articles/software-performance-cpu/"
+                  },
+                  {
+                    label: "Software Performance: IO",
+                    href: "/en/articles/software-performance-io/"
+                  }
+                ]
+              },
           {
                 title: "A Brief History of quicX",
                 description: "From cppnet and hudp to a full QUIC stack — the years-long story of building quicX, a C++17 QUIC/HTTP/3 library, and how AI reshaped the pace of the journey.",
