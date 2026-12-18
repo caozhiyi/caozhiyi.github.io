@@ -91,4 +91,4 @@ agent 写代码太快，有些 PR 其实根本不该做。他们的办法是让�
 
 我把这两年关于 AI 编程的一些理解整理成了一本开源书《AI 编程的第一性原理》，书里更完整地讲了模型的生成机制、上下文与判断力，以及工程上该怎么和这样一台机器共事。
 
-[《AI 编程的第一性原理》 GitHub 仓库](https://github.com/caozhiyi/ai-programming-book)
+[《AI 编程的第一性原理》在线阅读](https://caozhiyi.cc/ai-programming-book/)

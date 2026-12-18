@@ -301,7 +301,7 @@ This classification is your high-level map — keep these three buckets in mind,
 In practice, design patterns are best understood as **proven OOP practices for recurring situations**. Each pattern is an abstraction of a problem shape. A few examples:
 
 - **Factory** — abstracts the creation of instances of a common interface, so callers don't have to know the concrete type.
-- **Abstract Factory** — abstraction over factories themselves. Many articles say it abstracts "product families," which leaves people confused. Plainer version: an abstract factory creates factories, which create concrete instances.
+- **Abstract Factory** — an abstraction for creating families of related or dependent objects without specifying their concrete classes, so callers obtain a matching suite of components through one factory interface.
 - **Builder** — encapsulates a complex construction process. If creating an instance involves intricate logic, put that logic explicitly inside a builder.
 - **Chain of Responsibility** — an abstraction for sequential strategy execution. When data needs to flow through a fixed sequence of policies, compose them as a chain.
 - **Strategy** — abstracts an algorithm. When an algorithm has several implementations, lift the algorithm into an interface and swap implementations dynamically.

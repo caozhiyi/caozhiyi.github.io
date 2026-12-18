@@ -209,4 +209,4 @@ Together they form one foundational view: **everything that happens between you 
 
 I've been pulling these threads further along this same line, and turning my notes into an open-source book: *First Principles of AI Coding*. If this kind of thinking interests you, you can keep reading here:
 
-[*First Principles of AI Coding* on GitHub](https://github.com/caozhiyi/ai-programming-book)
+[Read *First Principles of AI Coding* online](https://caozhiyi.cc/ai-programming-book/en/)

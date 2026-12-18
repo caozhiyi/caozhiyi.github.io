@@ -275,21 +275,51 @@ const sharedWritings = {
       description: "重读“软件吞噬世界”，剖析软件为何只吃掉了世界能被规则化的那一半，以及 Token 化如何为剩下的另一半打开新的产业轨迹。",
       href: "/zh/articles/software-second-half/",
       meta: "AI 编程 · 产业趋势",
-      publishedAt: "2026-07-04"
+      publishedAt: "2026-07-04",
+      related: [
+        {
+          label: "从 API 网关到 AI 网关：当基础设施被 Token 撑开",
+          href: "/zh/articles/ai-gateway-as-infra/"
+        },
+        {
+          label: "被重新定价的工程师",
+          href: "/zh/articles/engineer-repricing/"
+        }
+      ]
     },
     {
       title: "被重新定价的工程师",
       description: "从规则化时代到 Token 化时代，工程师的能力清单正在被市场重新结算：编码实现在贬值，判断力资产在升值。",
       href: "/zh/articles/engineer-repricing/",
       meta: "AI 编程 · Career",
-      publishedAt: "2026-07-17"
+      publishedAt: "2026-07-17",
+      related: [
+        {
+          label: "软件吃掉了世界的一半：从规则化到 Token 化的产业轨迹",
+          href: "/zh/articles/software-second-half/"
+        },
+        {
+          label: "从 API 网关到 AI 网关：当基础设施被 Token 撑开",
+          href: "/zh/articles/ai-gateway-as-infra/"
+        }
+      ]
     },
     {
       title: "从 API 网关到 AI 网关：当基础设施被 Token 撑开",
       description: "LLM 调用打破了传统 API 网关“内容黑盒”与“行为确定”的两个前提，催生出新一层承载不确定性的基础设施：AI 网关。",
       href: "/zh/articles/ai-gateway-as-infra/",
       meta: "AI 编程 · Infra",
-      publishedAt: "2026-07-13"
+      publishedAt: "2026-07-13",
+      related: [
+        {
+          label: "软件吃掉了世界的一半：从规则化到 Token 化的产业轨迹",
+          href: "/zh/articles/software-second-half/"
+        },
+        {
+          label: "被重新定价的工程师",
+          href: "/zh/articles/engineer-repricing/"
+        }
+      ]
     },
     {
       title: "它不是低配的人：关于 LLM 智能本身的几个判断",
@@ -360,7 +390,7 @@ const sharedWritings = {
       ]
     },
     {
-      title: "浪潮之中：从 Verb Coding 到 AI 协作——一名技术人的反思与重构",
+      title: "浪潮之中：从 Vibe Coding 到 AI 协作——一名技术人的反思与重构",
       description: "回望 AI 编程这两年，从粘贴代码、Copilot 到 Agent 协作，聊聊这场技术浪潮带来的反思与思考。",
       href: "/zh/articles/ai-collaboration/",
       meta: "AI 编程 · AI 协作",
@@ -374,18 +404,50 @@ const sharedWritings = {
       publishedAt: "2025-10-14"
     },
     {
+      title: "面向对象编程",
+      description: "从软件危机、抽象、SOLID 原则到设计模式，重新理解面向对象为什么出现，以及它真正解决了什么问题。",
+      href: "/zh/articles/object-oriented-programming/",
+      meta: "系统设计 · OOP",
+      publishedAt: "2025-08-17"
+    },
+    {
       title: "互联网围城（下）：从技术奴隶到命运抗争",
       description: "在日常积累中掌握可进可退的主动权，理智地面对工作与同事关系，并在莫测的职业发展道路上保持抗争。",
       href: "/zh/articles/slave-to-fate/",
       meta: "行业感悟 · Career",
-      publishedAt: "2025-06-28"
+      publishedAt: "2025-06-28",
+      related: [
+        {
+          label: "互联网围城：学习诅咒与 35 岁断崖的战争",
+          href: "/zh/articles/internet-siege/"
+        }
+      ]
     },
     {
       title: "互联网围城：学习诅咒与 35 岁断崖的战争",
       description: "站在技术从业者的角度，聊聊互联网的行业特点、学习诅咒、加班成风、以及 35 岁职业危机与跳槽选择。",
       href: "/zh/articles/internet-siege/",
       meta: "行业感悟 · Career",
-      publishedAt: "2025-06-27"
+      publishedAt: "2025-06-27",
+      related: [
+        {
+          label: "互联网围城（下）：从技术奴隶到命运抗争",
+          href: "/zh/articles/slave-to-fate/"
+        }
+      ]
+    },
+    {
+      title: "深入剖析网络 IO 复用",
+      description: "从 socket、非阻塞调用、select/poll 到 epoll、线程模型和缓存组织，拆解高性能网络编程的底层机制。",
+      href: "/zh/articles/network-io-multiplexing/",
+      meta: "系统设计 · Networking",
+      publishedAt: "2025-06-08",
+      related: [
+        {
+          label: "《深入解析 QUIC 与 HTTP/3》第 3 章：管道与枢纽——网络 IO 的架构抽象",
+          href: "https://caozhiyi.cc/quicx-book/01_infrastructure/03_network_io_abstraction/"
+        }
+      ]
     },
     {
       title: "如何避免软件腐朽",
@@ -393,6 +455,13 @@ const sharedWritings = {
       href: "/zh/articles/avoid-software-decay/",
       meta: "系统设计 · 架构",
       publishedAt: "2025-05-10"
+    },
+    {
+      title: "如何做好一个技术 Leader",
+      description: "围绕第三驱动力、以身作则、建立私交和团队氛围，整理一线技术管理中的经验与取舍。",
+      href: "/zh/articles/leader/",
+      meta: "行业感悟 · Leadership",
+      publishedAt: "2025-01-15"
     },
     {
       title: "架构实战：数据转换服务",
@@ -539,21 +608,51 @@ const sharedWritings = {
       description: "A long-form reflection on why software has only ever eaten the rule-governed half of the world, and how tokens are opening a new trajectory for the rest.",
       href: "/en/articles/software-second-half/",
       meta: "AI Coding · Industry",
-      publishedAt: "2026-07-04"
+      publishedAt: "2026-07-04",
+      related: [
+        {
+          label: "From API Gateway to AI Gateway: How Tokens Reshape Infrastructure",
+          href: "/en/articles/ai-gateway-as-infra/"
+        },
+        {
+          label: "The Repriced Engineer",
+          href: "/en/articles/engineer-repricing/"
+        }
+      ]
     },
     {
       title: "The Repriced Engineer",
       description: "As the industry shifts from rule-based to token-based delivery, software engineers' skill sets are being repriced: raw coding depreciates while judgment becomes the new scarce asset.",
       href: "/en/articles/engineer-repricing/",
       meta: "AI Coding · Career",
-      publishedAt: "2026-07-17"
+      publishedAt: "2026-07-17",
+      related: [
+        {
+          label: "Software Ate Only Half the World: From Rules to Tokens",
+          href: "/en/articles/software-second-half/"
+        },
+        {
+          label: "From API Gateway to AI Gateway: How Tokens Reshape Infrastructure",
+          href: "/en/articles/ai-gateway-as-infra/"
+        }
+      ]
     },
     {
       title: "From API Gateway to AI Gateway: How Tokens Reshape Infrastructure",
       description: "LLM traffic breaks the two hidden assumptions of the traditional API gateway — opaque payloads and deterministic behavior — and forces a new infrastructure layer that governs non-deterministic calls.",
       href: "/en/articles/ai-gateway-as-infra/",
       meta: "AI Coding · Infra",
-      publishedAt: "2026-07-13"
+      publishedAt: "2026-07-13",
+      related: [
+        {
+          label: "Software Ate Only Half the World: From Rules to Tokens",
+          href: "/en/articles/software-second-half/"
+        },
+        {
+          label: "The Repriced Engineer",
+          href: "/en/articles/engineer-repricing/"
+        }
+      ]
     },
     {
       title: "Not a Lesser Human: Notes on What LLMs Actually Are",
@@ -749,598 +848,132 @@ const sharedWritings = {
   ] satisfies Record<Locale, HighlightItem[]>
 };
 
-const sharedWritingGroups = {
+const writingsBySlug = (locale: Locale): Map<string, HighlightItem> =>
+  new Map(
+    sharedWritings[locale].map((item) => {
+      const slug = item.href.replace(/^\/(zh|en)\/articles\//, "").replace(/\/$/, "");
+      return [slug, item];
+    })
+  );
+
+const pickWritings = (locale: Locale, slugs: string[]): HighlightItem[] => {
+  const index = writingsBySlug(locale);
+  return slugs.map((slug) => {
+    const item = index.get(slug);
+    if (!item) {
+      throw new Error(`Unknown writing slug "${slug}" for locale "${locale}"`);
+    }
+    return item;
+  });
+};
+
+const sharedWritingGroups: Record<Locale, WritingGroup[]> = {
   zh: [
     {
       name: "系统设计",
       description: "从抽象、性能、内存和 IO 等底层约束出发，理解系统如何被组织起来。",
-      items: [
-          {
-                title: "生产环境性能排查实战：从火焰图盲区到 RingBuffer 陷阱",
-                description: "一次私有化项目交付中的生产性能排障实录：从容器内抓取 async-profiler 火焰图、撞上采样盲区，到借 JProfiler 线程时间线揪出同步网络阻塞与 RingBuffer WaitStrategy 陷阱，再用出口耗时打点拆解同步链路的周期性波动。",
-                href: "/zh/articles/production-performance-troubleshooting/",
-                meta: "系统设计 · Performance",
-                publishedAt: "2026-12-12",
-                related: [
-                  {
-                    label: "软件性能之 CPU",
-                    href: "/zh/articles/software-performance-cpu/"
-                  },
-                  {
-                    label: "软件性能之 IO",
-                    href: "/zh/articles/software-performance-io/"
-                  }
-                ]
-              },
-          {
-                title: "quicX 简史",
-                description: "从 cppnet、hudp 到 QUIC 协议栈，记录一个个人开发者历时多年用 C++ 实现 QUIC/HTTP3 的曲折历程，以及 AI 时代开发效率的变迁与感悟。",
-                href: "/zh/articles/quicx-history/",
-                meta: "系统设计 · Networking",
-                publishedAt: "2026-11-15",
-                related: [
-                  {
-                    label: "为什么我们需要 QUIC",
-                    href: "/zh/articles/why-we-need-quic/"
-                  }
-                ]
-              },
-          {
-                title: "深入理解内存管理",
-                description: "从物理内存、虚拟内存、用户态分配器到 C/C++、Rust、Java 与 Go 的运行时回收机制，串联起整条内存管理链路的设计与权衡。",
-                href: "/zh/articles/understanding-memory/",
-                meta: "系统设计 · Memory",
-                publishedAt: "2026-04-26"
-              },
-          {
-                title: "为什么我们需要 QUIC",
-                description: "知其然也要知其所以然，从 HTTP/1.x、HTTP/2 到 QUIC，剖析用户态协议栈解决队头阻塞、快速握手与连接迁移的必然性。",
-                href: "/zh/articles/why-we-need-quic/",
-                meta: "系统设计 · Networking",
-                publishedAt: "2026-03-01"
-              },
-          {
-                title: "面向对象编程",
-                description: "从软件危机、抽象、SOLID 原则到设计模式，重新理解面向对象为什么出现，以及它真正解决了什么问题。",
-                href: "/zh/articles/object-oriented-programming/",
-                meta: "系统设计 · OOP",
-                publishedAt: "2025-08-17"
-              },
-          {
-                title: "深入剖析网络 IO 复用",
-                description: "从 socket、非阻塞调用、select/poll 到 epoll、线程模型和缓存组织，拆解高性能网络编程的底层机制。",
-                href: "/zh/articles/network-io-multiplexing/",
-                meta: "系统设计 · Networking",
-                publishedAt: "2025-06-08",
-                related: [
-                  {
-                    label: "《深入解析 QUIC 与 HTTP/3》第 3 章：管道与枢纽——网络 IO 的架构抽象",
-                    href: "https://caozhiyi.cc/quicx-book/01_infrastructure/03_network_io_abstraction/"
-                  }
-                ]
-              },
-          {
-                title: "软件性能之 CPU",
-                description: "从多核、缓存、分支预测等硬件特性出发，探讨如何压榨 CPU 的计算时钟周期。",
-                href: "/zh/articles/software-performance-cpu/",
-                meta: "系统设计 · CPU",
-                publishedAt: "2025-05-31"
-              },
-          {
-                title: "软件性能之 IO",
-                description: "从磁盘、网络、内存和锁四个维度理解 IO 的性能瓶颈，以及系统设计如何用长板资源补短板。",
-                href: "/zh/articles/software-performance-io/",
-                meta: "系统设计 · Performance",
-                publishedAt: "2026-04-06",
-                related: [
-                  {
-                    label: "《深入解析 QUIC 与 HTTP/3》第 2 章：拷贝的艺术——零拷贝 Buffer 的生存哲学",
-                    href: "https://caozhiyi.cc/quicx-book/01_infrastructure/02_zero_copy_buffer/"
-                  }
-                ]
-              },
-          {
-                title: "架构实战：数据转换服务",
-                description: "以六边形架构为核心，融合责任链与组合模式，设计并落地一个高吞吐量、零硬编码扩展的数据服务。",
-                href: "/zh/articles/architecture-practice-data-conversion-service/",
-                meta: "系统设计 · 架构",
-                publishedAt: "2024-12-11"
-              },
-          {
-                title: "如何避免软件腐朽",
-                description: "反思为什么代码会不可避免地滑向腐朽的深渊，并讨论在工程设计与测试上如何减缓腐化速度。",
-                href: "/zh/articles/avoid-software-decay/",
-                meta: "系统设计 · 架构",
-                publishedAt: "2025-05-10"
-              },
-          {
-                title: "当查询遇到分布式",
-                description: "剖析微服务拆分后的列表查询困境，对比并总结 API 聚合、CQRS 与共用存储三种经典设计方案的权衡。",
-                href: "/zh/articles/distributed-query/",
-                meta: "系统设计 · 架构",
-                publishedAt: "2025-10-14"
-              },
-          {
-                title: "重构 CppNet 网络库",
-                description: "记录 CppNet 从三层到四层架构的彻底重构：引入独立 Dispatcher 与分层时间轮、改用线程本地存储消除全局锁、为何在 Windows 上放弃 IOCP 改用 wepoll，以及多线程惊群与单线程绑定连接的工程取舍。",
-                href: "/zh/articles/refactoring-cppnet/",
-                meta: "系统设计 · Networking",
-                publishedAt: "2021-06-29",
-                related: [
-                  {
-                    label: "C++ 网络库都干了什么：CppNet",
-                    href: "/zh/articles/cppnet-networking-library/"
-                  },
-                  {
-                    label: "深入剖析网络 IO 复用",
-                    href: "/zh/articles/network-io-multiplexing/"
-                  },
-                  {
-                    label: "quicX 简史",
-                    href: "/zh/articles/quicx-history/"
-                  }
-                ]
-              },
-          {
-                title: "C++ 网络库都干了什么：CppNet",
-                description: "以自研跨平台 C++11 TCP 异步网络库 CppNet 为例，梳理非阻塞 Socket、epoll 与 IOCP 的 Proactor/Reactor 抽象、多线程事件循环、惊群处理与分块循环缓存的设计与实现。",
-                href: "/zh/articles/cppnet-networking-library/",
-                meta: "系统设计 · Networking",
-                publishedAt: "2019-08-24",
-                related: [
-                  {
-                    label: "重构 CppNet 网络库",
-                    href: "/zh/articles/refactoring-cppnet/"
-                  },
-                  {
-                    label: "深入剖析网络 IO 复用",
-                    href: "/zh/articles/network-io-multiplexing/"
-                  }
-                ]
-              }
-      ]
+      items: pickWritings("zh", [
+        "production-performance-troubleshooting",
+        "quicx-history",
+        "understanding-memory",
+        "why-we-need-quic",
+        "object-oriented-programming",
+        "network-io-multiplexing",
+        "software-performance-cpu",
+        "software-performance-io",
+        "architecture-practice-data-conversion-service",
+        "avoid-software-decay",
+        "distributed-query",
+        "refactoring-cppnet",
+        "cppnet-networking-library"
+      ])
     },
     {
       name: "AI 编程",
       description: "围绕大模型、上下文、工具调用与工程闭环，记录 AI 编程系统背后的真实机制。",
-      items: [
-          {
-                title: "当 AI 说“我”时",
-                description: "AI 流畅地说出“我建议”“我刚才理解错了”，它说的“我”和人说的“我”是一回事吗？从语言学索引词、洛克与休谟、佛教无我到丹尼特的叙事重心与帕菲特的延续，剖析人机在第一人称背后的真实差异。",
-                href: "/zh/articles/when-ai-says-i/",
-                meta: "AI 编程 · 哲学思辨",
-                publishedAt: "2026-12-04",
-                related: [
-                  {
-                    label: "它不是低配的人：关于 LLM 智能本身的几个判断",
-                    href: "/zh/articles/llm-intelligence-blackbox/"
-                  }
-                ]
-              },
-          {
-                title: "AI 替我们写了代码，那谁来懂代码",
-                description: "当 AI 写了九成的代码、读代码也交给了机器，谁来真正懂代码？结合 Anthropic 的 code review 实践与解释深度错觉，聊聊代码理解的困境与个人的应对。",
-                href: "/zh/articles/who-understands-the-code/",
-                meta: "AI 编程 · Code Review",
-                publishedAt: "2026-11-15",
-                related: [
-                  {
-                    label: "在 AI 编程的今天，学好数据结构等基础还有必要吗？",
-                    href: "/zh/articles/ai-basic-learning/"
-                  }
-                ]
-              },
-          {
-                title: "软件吃掉了世界的一半：从规则化到 Token 化的产业轨迹",
-                description: "重读“软件吞噬世界”，剖析软件为何只吃掉了世界能被规则化的那一半，以及 Token 化如何为剩下的另一半打开新的产业轨迹。",
-                href: "/zh/articles/software-second-half/",
-                meta: "AI 编程 · 产业趋势",
-                publishedAt: "2026-07-04"
-              },
-          {
-                title: "被重新定价的工程师",
-                description: "从规则化时代到 Token 化时代，工程师的能力清单正在被市场重新结算：编码实现在贬值，判断力资产在升值。",
-                href: "/zh/articles/engineer-repricing/",
-                meta: "AI 编程 · Career",
-                publishedAt: "2026-07-17"
-              },
-          {
-                title: "从 API 网关到 AI 网关：当基础设施被 Token 撑开",
-                description: "LLM 调用打破了传统 API 网关“内容黑盒”与“行为确定”的两个前提，催生出新一层承载不确定性的基础设施：AI 网关。",
-                href: "/zh/articles/ai-gateway-as-infra/",
-                meta: "AI 编程 · Infra",
-                publishedAt: "2026-07-13"
-              },
-          {
-                title: "它不是低配的人：关于 LLM 智能本身的几个判断",
-                description: "实践跑在理论前面，每天被使用的 LLM 依然是没人说得清原理的黑盒。本文从图灵与塞尔的隔代对话、压缩与智能的等价性、涌现与收敛演化等视角，探讨大模型智能的本质及对人类自我定义的重构。",
-                href: "/zh/articles/llm-intelligence-blackbox/",
-                meta: "AI 编程 · 智能本质",
-                publishedAt: "2026-06-27"
-              },
-          {
-                title: "你以为在和 AI 聊天，其实是在管理一个有限的文本框",
-                description: "深入剖析大模型的上下文窗口、System Prompt 与多轮对话机制，理解如何高效在有限的注意力预算内做信息管理。",
-                href: "/zh/articles/ai-chat-is-context-management/",
-                meta: "AI 编程 · Context",
-                publishedAt: "2026-05-22"
-              },
-          {
-                title: "AI 时代的技术新人",
-                description: "探讨在 AI 自动生成代码的时代下，技术新人成长路径的改变，以及如何培养真正核心的系统设计与判断力。",
-                href: "/zh/articles/ai-area-studying/",
-                meta: "AI 编程 · Career",
-                publishedAt: "2026-05-15"
-              },
-          {
-                title: "在 AI 编程的今天，学好数据结构等基础还有必要吗？",
-                description: "探讨有了 AI 辅助编码后，数据结构、算法等底层基础知识对培养程序员核心判断力的意义。",
-                href: "/zh/articles/ai-basic-learning/",
-                meta: "AI 编程 · Foundations",
-                publishedAt: "2026-05-29"
-              },
-          {
-                title: "大模型是怎么“思考”的",
-                description: "从 Token、注意力、自回归生成和采样机制出发，解释大模型在代码场景中为什么会惊艳，也为什么会犯错。",
-                href: "/zh/articles/ai-understanding-code-illusion/",
-                meta: "AI 编程 · LLM",
-                publishedAt: "2026-05-20"
-              },
-          {
-                title: "浪潮之中：从 Verb Coding 到 AI 协作——一名技术人的反思与重构",
-                description: "回望 AI 编程这两年，从粘贴代码、Copilot 到 Agent 协作，聊聊这场技术浪潮带来的反思与思考。",
-                href: "/zh/articles/ai-collaboration/",
-                meta: "AI 编程 · AI 协作",
-                publishedAt: "2025-12-14"
-              }
-      ]
+      items: pickWritings("zh", [
+        "when-ai-says-i",
+        "who-understands-the-code",
+        "software-second-half",
+        "engineer-repricing",
+        "ai-gateway-as-infra",
+        "llm-intelligence-blackbox",
+        "ai-chat-is-context-management",
+        "ai-area-studying",
+        "ai-basic-learning",
+        "ai-understanding-code-illusion",
+        "ai-collaboration"
+      ])
     },
     {
       name: "行业感悟",
       description: "关于技术管理、工程师成长和团队协作的长期观察。",
-      items: [
-          {
-                title: "《编程者日记（残）》",
-                description: "一部科幻视角的工程师日记，从 2023 到 2029，记录了一名技术人在 AI 协作、自驱动与 Agent 化浪潮下的心态变迁。",
-                href: "/zh/articles/coding-diary/",
-                meta: "行业感悟 · Career",
-                publishedAt: "2026-05-27"
-              },
-          {
-                title: "当无聊消失之后",
-                description: "从短视频、算法推荐与注意力经济出发，反思信息过载时代对个人注意力与独立判断力的深度塑造。",
-                href: "/zh/articles/ai-attention/",
-                meta: "行业感悟 · Attention",
-                publishedAt: "2026-05-23"
-              },
-          {
-                title: "如何做好一个技术 Leader",
-                description: "围绕第三驱动力、以身作则、建立私交和团队氛围，整理一线技术管理中的经验与取舍。",
-                href: "/zh/articles/leader/",
-                meta: "行业感悟 · Leadership",
-                publishedAt: "2025-01-15"
-              },
-          {
-                title: "互联网围城：学习诅咒与 35 岁断崖的战争",
-                description: "站在技术从业者的角度，聊聊互联网的行业特点、学习诅咒、加班成风、以及 35 岁职业危机与跳槽选择。",
-                href: "/zh/articles/internet-siege/",
-                meta: "行业感悟 · Career",
-                publishedAt: "2025-06-27"
-              },
-          {
-                title: "互联网围城（下）：从技术奴隶到命运抗争",
-                description: "在日常积累中掌握可进可退的主动权，理智地面对工作与同事关系，并在莫测的职业发展道路上保持抗争。",
-                href: "/zh/articles/slave-to-fate/",
-                meta: "行业感悟 · Career",
-                publishedAt: "2025-06-28"
-              }
-      ]
+      items: pickWritings("zh", [
+        "coding-diary",
+        "ai-attention",
+        "leader",
+        "internet-siege",
+        "slave-to-fate"
+      ])
     },
     {
       name: "其他",
       description: "暂时不归入固定专题，但后续可以继续扩展的写作入口。",
-      items: [
-          
-      ]
+      items: []
     }
   ],
   en: [
     {
       name: "Systems Design",
       description: "Essays on abstraction, performance, memory, I/O, and the constraints that shape software systems.",
-      items: [
-          {
-                title: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
-                description: "A real-world JVM production profiling postmortem: capturing async-profiler flame graphs inside Docker, hitting the on-CPU sampling blind spot, uncovering blocking I/O and RingBuffer WaitStrategy contention with JProfiler, and isolating periodic latency spikes across a synchronous pipeline.",
-                href: "/en/articles/production-performance-troubleshooting/",
-                meta: "Systems · Performance",
-                publishedAt: "2026-12-12",
-                related: [
-                  {
-                    label: "Software Performance: CPU",
-                    href: "/en/articles/software-performance-cpu/"
-                  },
-                  {
-                    label: "Software Performance: I/O",
-                    href: "/en/articles/software-performance-io/"
-                  }
-                ]
-              },
-          {
-                title: "A Brief History of quicX",
-                description: "From CppNet and hudp to a full QUIC stack — the years-long story of building quicX, a C++17 QUIC/HTTP/3 library, and how AI reshaped the pace of the journey.",
-                href: "/en/articles/quicx-history/",
-                meta: "Systems · Networking",
-                publishedAt: "2026-11-15",
-                related: [
-                  {
-                    label: "Why We Need QUIC",
-                    href: "/en/articles/why-we-need-quic/"
-                  }
-                ]
-              },
-          {
-                title: "Understanding Memory Management",
-                description: "A deep dive into memory management from physical and virtual memory to user-space allocators and runtime GC designs across C/C++, Rust, Java, and Go.",
-                href: "/en/articles/understanding-memory/",
-                meta: "Systems · Memory",
-                publishedAt: "2026-04-26"
-              },
-          {
-                title: "Why We Need QUIC",
-                description: "An explanation of the evolution from HTTP/1.x and HTTP/2 to QUIC, analyzing why we need user-space protocols to solve head-of-line blocking, enable 0-RTT handshakes, and support connection migration.",
-                href: "/en/articles/why-we-need-quic/",
-                meta: "Systems · Networking",
-                publishedAt: "2026-03-01",
-                related: [
-                  {
-                    label: "Inside QUIC & HTTP/3, Ch. 13: The Cost of Reliability — Why QUIC Doesn't Copy TCP (Chinese)",
-                    href: "https://caozhiyi.cc/quicx-book/03_reliable/13_why_quic_rebuilds_reliability/"
-                  }
-                ]
-              },
-          {
-                title: "Object-Oriented Programming",
-                description: "A reflection on OOP through the software crisis, abstraction, SOLID principles, and design patterns.",
-                href: "/en/articles/object-oriented-programming/",
-                meta: "Systems · OOP",
-                publishedAt: "2025-08-17"
-              },
-          {
-                title: "Network I/O Multiplexing",
-                description: "An exploration of sockets, non-blocking I/O, select/poll, epoll, threading models, and buffer management.",
-                href: "/en/articles/network-io-multiplexing/",
-                meta: "Systems · Networking",
-                publishedAt: "2025-06-08",
-                related: [
-                  {
-                    label: "Inside QUIC & HTTP/3, Ch. 3: Pipes and Hubs — The Architecture of Network I/O (Chinese)",
-                    href: "https://caozhiyi.cc/quicx-book/01_infrastructure/03_network_io_abstraction/"
-                  }
-                ]
-              },
-          {
-                title: "Software Performance: CPU",
-                description: "An exploration of CPU hardware traits like multi-core execution, cache lines, and branch prediction, and how to optimize compute-bound code.",
-                href: "/en/articles/software-performance-cpu/",
-                meta: "Systems · CPU",
-                publishedAt: "2025-05-31",
-                related: [
-                  {
-                    label: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
-                    href: "/en/articles/production-performance-troubleshooting/"
-                  }
-                ]
-              },
-          {
-                title: "Software Performance: I/O",
-                description: "An exploration of I/O bottlenecks across disk, network, memory, and locks, and how system design leverages abundant resources to offset tight bottlenecks.",
-                href: "/en/articles/software-performance-io/",
-                meta: "Systems · I/O",
-                publishedAt: "2026-04-06",
-                related: [
-                  {
-                    label: "Production Performance Troubleshooting: From Flame Graph Blind Spots to RingBuffer Pitfalls",
-                    href: "/en/articles/production-performance-troubleshooting/"
-                  },
-                  {
-                    label: "Inside QUIC & HTTP/3, Ch. 2: The Art of Copies — The Philosophy of Zero-Copy Buffers (Chinese)",
-                    href: "https://caozhiyi.cc/quicx-book/01_infrastructure/02_zero_copy_buffer/"
-                  }
-                ]
-              },
-          {
-                title: "Architecture in Practice: Building a Data Conversion Service",
-                description: "Designing and building a high-throughput, extensible data service with no hardcoded rules, combining hexagonal architecture, chain of responsibility, and composite patterns.",
-                href: "/en/articles/architecture-practice-data-conversion-service/",
-                meta: "Systems · Design",
-                publishedAt: "2024-12-11"
-              },
-          {
-                title: "Avoiding Software Decay",
-                description: "A reflection on why codebases inevitably degrade over time, and engineering strategies to keep technical debt in check.",
-                href: "/en/articles/avoid-software-decay/",
-                meta: "Systems · Architecture",
-                publishedAt: "2025-05-10"
-              },
-          {
-                title: "When Queries Meet Distributed Systems",
-                description: "An examination of list querying challenges in microservices, detailing the trade-offs between API composition, CQRS, and shared database patterns.",
-                href: "/en/articles/distributed-query/",
-                meta: "Systems · Design",
-                publishedAt: "2025-10-14"
-              },
-          {
-                title: "Refactoring CppNet",
-                description: "Notes on refactoring CppNet from three layers to four: introducing a dedicated dispatcher and hierarchical timing wheel, replacing global locks with thread-local maps, why Windows moved from IOCP to wepoll, and thundering-herd trade-offs.",
-                href: "/en/articles/refactoring-cppnet/",
-                meta: "Systems · Networking",
-                publishedAt: "2021-06-29",
-                related: [
-                  {
-                    label: "What a C++ Network Library Actually Does: CppNet",
-                    href: "/en/articles/cppnet-networking-library/"
-                  },
-                  {
-                    label: "Network I/O Multiplexing",
-                    href: "/en/articles/network-io-multiplexing/"
-                  },
-                  {
-                    label: "A Brief History of quicX",
-                    href: "/en/articles/quicx-history/"
-                  }
-                ]
-              },
-          {
-                title: "What a C++ Network Library Actually Does: CppNet",
-                description: "Inside the design of CppNet, a cross-platform C++11 asynchronous TCP networking library — covering non-blocking sockets, unifying epoll and IOCP behind a Proactor API, multi-threaded event loops, thundering-herd handling, and chunked ring buffers.",
-                href: "/en/articles/cppnet-networking-library/",
-                meta: "Systems · Networking",
-                publishedAt: "2019-08-24",
-                related: [
-                  {
-                    label: "Refactoring CppNet",
-                    href: "/en/articles/refactoring-cppnet/"
-                  },
-                  {
-                    label: "Network I/O Multiplexing",
-                    href: "/en/articles/network-io-multiplexing/"
-                  }
-                ]
-              }
-      ]
+      items: pickWritings("en", [
+        "production-performance-troubleshooting",
+        "quicx-history",
+        "understanding-memory",
+        "why-we-need-quic",
+        "object-oriented-programming",
+        "network-io-multiplexing",
+        "software-performance-cpu",
+        "software-performance-io",
+        "architecture-practice-data-conversion-service",
+        "avoid-software-decay",
+        "distributed-query",
+        "refactoring-cppnet",
+        "cppnet-networking-library"
+      ])
     },
     {
       name: "AI Coding",
       description: "Essays on LLMs, context, tool use, and the engineering loops behind AI coding systems.",
-      items: [
-          {
-                title: "When AI Says \"I\"",
-                description: "AI says \"I suggest\" and \"I misunderstood earlier\" without missing a beat — is its \"I\" anything like ours? Tracing indexicals, Locke, Hume, Buddhist non-self, Dennett's center of narrative gravity, and Parfit's continuity to see what really separates human and machine.",
-                href: "/en/articles/when-ai-says-i/",
-                meta: "AI Coding · Philosophy",
-                publishedAt: "2026-12-04",
-                related: [
-                  {
-                    label: "Not a Lesser Human: Notes on What LLMs Actually Are",
-                    href: "/en/articles/llm-intelligence-blackbox/"
-                  }
-                ]
-              },
-          {
-                title: "AI Writes the Code for Us Now — So Who Understands It?",
-                description: "When AI writes ninety percent of the code and machines do most of the reading, who truly understands the code? Reflections on Anthropic's code review practices, the illusion of explanatory depth, and what AI-generated explanations can never tell us.",
-                href: "/en/articles/who-understands-the-code/",
-                meta: "AI Coding · Code Review",
-                publishedAt: "2026-11-15",
-                related: [
-                  {
-                    label: "Should We Still Learn CS Fundamentals in the Age of AI Coding?",
-                    href: "/en/articles/ai-basic-learning/"
-                  }
-                ]
-              },
-          {
-                title: "Software Ate Only Half the World: From Rules to Tokens",
-                description: "A long-form reflection on why software has only ever eaten the rule-governed half of the world, and how tokens are opening a new trajectory for the rest.",
-                href: "/en/articles/software-second-half/",
-                meta: "AI Coding · Industry",
-                publishedAt: "2026-07-04"
-              },
-          {
-                title: "The Repriced Engineer",
-                description: "As the industry shifts from rule-based to token-based delivery, software engineers' skill sets are being repriced: raw coding depreciates while judgment becomes the new scarce asset.",
-                href: "/en/articles/engineer-repricing/",
-                meta: "AI Coding · Career",
-                publishedAt: "2026-07-17"
-              },
-          {
-                title: "From API Gateway to AI Gateway: How Tokens Reshape Infrastructure",
-                description: "LLM traffic breaks the two hidden assumptions of the traditional API gateway — opaque payloads and deterministic behavior — and forces a new infrastructure layer that governs non-deterministic calls.",
-                href: "/en/articles/ai-gateway-as-infra/",
-                meta: "AI Coding · Infra",
-                publishedAt: "2026-07-13"
-              },
-          {
-                title: "Not a Lesser Human: Notes on What LLMs Actually Are",
-                description: "An essay exploring the nature of LLM intelligence through the lens of Turing, Searle, compression theory, and convergent evolution.",
-                href: "/en/articles/llm-intelligence-blackbox/",
-                meta: "AI Coding · Intelligence",
-                publishedAt: "2026-06-27"
-              },
-          {
-                title: "You Think You're Chatting with AI — You're Actually Managing a Finite Text Box",
-                description: "An analysis of LLM context windows, system prompts, and multi-turn conversations — and how to manage information within a finite attention budget.",
-                href: "/en/articles/ai-chat-is-context-management/",
-                meta: "AI Coding · Context",
-                publishedAt: "2026-05-22",
-                related: [
-                  {
-                    label: "First Principles of AI Coding, Ch. 9: Token Economics and the Art of Context Engineering",
-                    href: "https://caozhiyi.cc/ai-programming-book/en/09.Token%20Economics%20and%20the%20Art%20of%20Context%20Engineering/"
-                  }
-                ]
-              },
-          {
-                title: "Junior Engineers in the AI Era",
-                description: "A reflection on how AI affects the growth path of junior developers, and how to cultivate core judgment and systems thinking.",
-                href: "/en/articles/ai-area-studying/",
-                meta: "AI Coding · Career",
-                publishedAt: "2026-05-15"
-              },
-          {
-                title: "Should We Still Learn CS Fundamentals in the Age of AI Coding?",
-                description: "An examination of why CS fundamentals like data structures and algorithms remain critical for developer judgment in the AI era.",
-                href: "/en/articles/ai-basic-learning/",
-                meta: "AI Coding · Foundations",
-                publishedAt: "2026-05-29"
-              },
-          {
-                title: "How LLMs \"Think\"",
-                description: "An explanation of tokens, attention, autoregressive generation, sampling, and why LLMs can be both impressive and unreliable in coding work.",
-                href: "/en/articles/ai-understanding-code-illusion/",
-                meta: "AI Coding · LLM",
-                publishedAt: "2026-05-20"
-              },
-          {
-                title: "Riding the Wave: From Vibe Coding to AI Collaboration",
-                description: "A reflection on the evolution of AI coding from chatbots and Copilots to autonomous agents, and what it means for developers.",
-                href: "/en/articles/ai-collaboration/",
-                meta: "AI Coding · Collaboration",
-                publishedAt: "2025-12-14"
-              }
-      ]
+      items: pickWritings("en", [
+        "when-ai-says-i",
+        "who-understands-the-code",
+        "software-second-half",
+        "engineer-repricing",
+        "ai-gateway-as-infra",
+        "llm-intelligence-blackbox",
+        "ai-chat-is-context-management",
+        "ai-area-studying",
+        "ai-basic-learning",
+        "ai-understanding-code-illusion",
+        "ai-collaboration"
+      ])
     },
     {
       name: "Industry Reflections",
-      description: "Essays on engineering leadership, teamwork, and long-term technical judgment.",
-      items: [
-          {
-                title: "The Developer's Diary (Fragments)",
-                description: "A sci-fi developer diary spanning 2023 to 2029, tracing one engineer's journey through AI collaboration and agent-driven workflows.",
-                href: "/en/articles/coding-diary/",
-                meta: "Reflection · Career",
-                publishedAt: "2026-05-27"
-              },
-          {
-                title: "When Boredom Disappears",
-                description: "An exploration of recommendation algorithms, the attention economy, and how constant stimulation shapes our judgment and focus.",
-                href: "/en/articles/ai-attention/",
-                meta: "Reflection · Attention",
-                publishedAt: "2026-05-23"
-              }
-      ]
+      description: "Essays on attention, craft, and long-term perspective in software engineering.",
+      items: pickWritings("en", [
+        "coding-diary",
+        "ai-attention"
+      ])
     },
     {
       name: "Other",
       description: "Standalone essays and notes outside the main series.",
-      items: [
-          
-      ]
+      items: []
     }
-  ] satisfies Record<Locale, WritingGroup[]>
+  ]
 };
-
 const sharedConnect = {
   zh: [
     {

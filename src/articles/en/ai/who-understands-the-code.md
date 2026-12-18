@@ -91,4 +91,4 @@ Even if the people who understand the code are slowly dwindling, the rollback an
 
 Over these two years I've gathered my understanding of AI coding into an open-source book, *First Principles of AI Coding*. It covers, in far more depth, how these models generate code, the role of context and judgment, and how to work with such a machine on real engineering work.
 
-[*First Principles of AI Coding* — GitHub repository](https://github.com/caozhiyi/ai-programming-book)
+[Read *First Principles of AI Coding* online](https://caozhiyi.cc/ai-programming-book/en/)

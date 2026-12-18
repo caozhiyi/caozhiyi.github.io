@@ -43,7 +43,7 @@ const { Content } = post;
 const rawContent = post.rawContent();
 const titleLine = rawContent.split("\n").find((line) => line.trim().startsWith("# "));
 const locale = Astro.params.locale as Locale;
-const title = titleLine ? titleLine.replace(/#\s*/, "").replace(/\s*->\s*done\s*$/, "").trim() : (locale === "zh" ? "文章" : "Article");
+const title = titleLine ? titleLine.replace(/^#\s*/, "").replace(/`/g, "").replace(/\s*->\s*done\s*$/, "").trim() : (locale === "zh" ? "文章" : "Article");
 const content = siteContent[locale];
 
 // Find this article's metadata: first in flat writings, then in grouped writings

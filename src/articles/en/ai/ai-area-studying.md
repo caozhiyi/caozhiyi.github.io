@@ -66,4 +66,4 @@ Otherwise, "efficiency" is often just a nicer wrapper around never really unders
 
 And if a whole industry quietly settles into that state, what it loses over time probably won't just be the hands that used to write the code.
 
-I've been thinking through these questions on and off for a while, and I've been collecting these notes into a small open-source book on AI coding, kept on GitHub and updated bit by bit. If any of this resonates with you, or if you happen to be in the middle of the same transition, you might find it worth a look: [AI-programming-book](https://github.com/caozhiyi/AI-programming-book)
+I've been thinking through these questions on and off for a while, and I've been collecting these notes into a free open-source online book on AI coding, updated bit by bit. If any of this resonates with you, or if you happen to be in the middle of the same transition, you might find it worth a look: [Read *First Principles of AI Coding* online](https://caozhiyi.cc/ai-programming-book/en/)
